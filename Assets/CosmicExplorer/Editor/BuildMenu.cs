@@ -10,6 +10,23 @@ namespace CosmicExplorer.EditorTools
     {
         const string ScenePath = "Assets/CosmicExplorer/Scenes/Space.unity";
 
+        /// <summary>Zips the build (without Unity's debug backup folder) for itch.io / GitHub releases.</summary>
+        static string MakeZip(string buildDir, string zipPath)
+        {
+            if (File.Exists(zipPath)) File.Delete(zipPath);
+            using (var zip = System.IO.Compression.ZipFile.Open(zipPath, System.IO.Compression.ZipArchiveMode.Create))
+            {
+                foreach (var file in Directory.GetFiles(buildDir, "*", SearchOption.AllDirectories))
+                {
+                    string rel = file.Substring(buildDir.Length + 1).Replace('\\', '/');
+                    if (rel.Contains("DontShipItWithYourGame")) continue;
+                    System.IO.Compression.ZipFileExtensions.CreateEntryFromFile(zip, file, "CosmicExplorer/" + rel,
+                        System.IO.Compression.CompressionLevel.Optimal);
+                }
+            }
+            return zipPath;
+        }
+
         [MenuItem("Cosmic Explorer/Build Windows Game (.exe)")]
         public static void BuildWindows()
         {
@@ -41,9 +58,10 @@ namespace CosmicExplorer.EditorTools
             var report = BuildPipeline.BuildPlayer(options);
             if (report.summary.result == BuildResult.Succeeded)
             {
+                string zip = MakeZip(outDir, Path.Combine(projectRoot, "CosmicExplorer.zip"));
                 EditorUtility.DisplayDialog("Cosmic Explorer",
-                    $"Game built!\n\n{exe}\n\nCopy the whole Build folder to share or present the game.", "Open folder");
-                EditorUtility.RevealInFinder(exe);
+                    $"Game built!\n\n{exe}\n\nShareable ZIP: {zip}", "Open folder");
+                EditorUtility.RevealInFinder(zip);
             }
             else
             {
