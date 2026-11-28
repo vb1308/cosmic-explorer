@@ -1,0 +1,1983 @@
+{
+ "destinations": [
+  {
+   "id": "sun",
+   "name": "The Sun",
+   "indianName": "Surya",
+   "kind": "star",
+   "subtitle": "The star at the centre of our Solar System",
+   "stats": [
+    "Diameter: 1.39 million km",
+    "Surface: about 5,500 °C",
+    "Age: about 4.6 billion years"
+   ],
+   "facts": [
+    "The Sun is a star, a giant ball of hot gas made mostly of hydrogen and helium.",
+    "It holds about 99.8% of all the mass in the Solar System.",
+    "It shines by nuclear fusion: in its core, hydrogen is squeezed into helium, releasing huge energy.",
+    "Its core is about 15 million °C, while the surface is about 5,500 °C.",
+    "Sunlight takes about 8 minutes 20 seconds to reach Earth."
+   ],
+   "quiz": [
+    {
+     "q": "How long does sunlight take to reach Earth?",
+     "options": [
+      "About 8 seconds",
+      "About 8 minutes",
+      "About 8 hours",
+      "About 8 days"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What process makes the Sun shine?",
+     "options": [
+      "Burning coal",
+      "Nuclear fission",
+      "Nuclear fusion",
+      "Lightning"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What share of the Solar System's mass does the Sun hold?",
+     "options": [
+      "About 50%",
+      "About 75%",
+      "About 90%",
+      "About 99.8%"
+     ],
+     "answer": 3
+    },
+    {
+     "q": "Which two gases is the Sun mostly made of?",
+     "options": [
+      "Oxygen and nitrogen",
+      "Hydrogen and helium",
+      "Carbon dioxide and methane",
+      "Neon and argon"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "mercury",
+   "name": "Mercury",
+   "indianName": "Budh",
+   "kind": "planet",
+   "subtitle": "The smallest planet, and the closest to the Sun",
+   "stats": [
+    "Diameter: 4,880 km",
+    "Year: 88 Earth days",
+    "Moons: 0"
+   ],
+   "facts": [
+    "Mercury is the smallest planet and the closest one to the Sun.",
+    "It races around the Sun in just 88 Earth days, the shortest year of any planet.",
+    "It has almost no atmosphere, so it can't hold heat.",
+    "Days reach about 430 °C, but nights drop to about -180 °C.",
+    "Its grey surface is covered in craters, a lot like our Moon. It has no moons of its own."
+   ],
+   "quiz": [
+    {
+     "q": "Which planet is closest to the Sun?",
+     "options": [
+      "Venus",
+      "Mars",
+      "Mercury",
+      "Earth"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "How long is one year on Mercury?",
+     "options": [
+      "88 Earth days",
+      "365 Earth days",
+      "12 Earth years",
+      "1 Earth week"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Why are Mercury's nights so cold?",
+     "options": [
+      "It is far from the Sun",
+      "It has almost no atmosphere to hold heat",
+      "It is covered in ice",
+      "Its moons block the light"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many moons does Mercury have?",
+     "options": [
+      "None",
+      "One",
+      "Two",
+      "Twelve"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "venus",
+   "name": "Venus",
+   "indianName": "Shukra",
+   "kind": "planet",
+   "subtitle": "The hottest planet, wrapped in thick clouds",
+   "stats": [
+    "Diameter: 12,104 km",
+    "Surface: about 465 °C",
+    "Day: 243 Earth days"
+   ],
+   "facts": [
+    "Venus is the hottest planet, about 465 °C, even though Mercury is closer to the Sun.",
+    "Its thick carbon dioxide atmosphere traps heat: a runaway greenhouse effect.",
+    "Venus spins backwards compared with most planets, so the Sun rises in the west there.",
+    "A day on Venus (243 Earth days) is longer than its year (225 Earth days).",
+    "It is the brightest planet in our sky, often called the morning or evening star."
+   ],
+   "quiz": [
+    {
+     "q": "Why is Venus hotter than Mercury?",
+     "options": [
+      "It is closer to the Sun",
+      "Its thick CO2 atmosphere traps heat",
+      "It has active volcanoes everywhere",
+      "It is bigger than Mercury"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is unusual about the way Venus spins?",
+     "options": [
+      "It doesn't spin at all",
+      "It spins backwards",
+      "It spins on its side",
+      "It spins once an hour"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "On Venus, which is longer?",
+     "options": [
+      "A day",
+      "A year",
+      "They are equal",
+      "Neither, it has no days"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Venus is often called the...",
+     "options": [
+      "Red Planet",
+      "Ringed Planet",
+      "Morning or evening star",
+      "Ice giant"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "earth",
+   "name": "Earth",
+   "indianName": "Prithvi",
+   "kind": "planet",
+   "subtitle": "Our home, the only world known to have life",
+   "stats": [
+    "Diameter: 12,742 km",
+    "Year: 365.25 days",
+    "Moons: 1"
+   ],
+   "facts": [
+    "Earth is the only planet known to have life.",
+    "About 71% of its surface is covered by water.",
+    "Its air is about 78% nitrogen and 21% oxygen.",
+    "Earth's axis is tilted by about 23.5°, and this tilt gives us the seasons.",
+    "Its magnetic field shields us from harmful particles from the Sun and creates the auroras."
+   ],
+   "quiz": [
+    {
+     "q": "What causes Earth's seasons?",
+     "options": [
+      "Its distance from the Sun changing",
+      "The tilt of its axis",
+      "The Moon's gravity",
+      "Clouds blocking sunlight"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "About how much of Earth's surface is water?",
+     "options": [
+      "31%",
+      "50%",
+      "71%",
+      "90%"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which gas makes up most of Earth's air?",
+     "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Hydrogen"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What protects Earth from harmful particles from the Sun?",
+     "options": [
+      "Its magnetic field",
+      "Its oceans",
+      "The Moon",
+      "Its mountains"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "moon",
+   "name": "The Moon",
+   "indianName": "Chandra",
+   "kind": "moon",
+   "subtitle": "Earth's only natural satellite",
+   "stats": [
+    "Diameter: 3,474 km",
+    "Distance: about 384,400 km",
+    "Orbit: 27.3 days"
+   ],
+   "facts": [
+    "The Moon is Earth's only natural satellite, about 384,400 km away.",
+    "We always see the same side, because it spins once for every trip around Earth.",
+    "Its gravity is the main cause of the ocean tides on Earth.",
+    "In 1969, Neil Armstrong of Apollo 11 became the first person to walk on it.",
+    "In 2023, India's Chandrayaan-3 became the first mission to land near the Moon's south pole."
+   ],
+   "quiz": [
+    {
+     "q": "Who was the first person to walk on the Moon?",
+     "options": [
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Rakesh Sharma",
+      "Buzz Lightyear"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why do we always see the same side of the Moon?",
+     "options": [
+      "The Moon doesn't spin",
+      "It spins once for every orbit around Earth",
+      "Earth blocks the other side",
+      "The far side is always dark"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the main cause of ocean tides?",
+     "options": [
+      "Wind",
+      "Earthquakes",
+      "The Moon's gravity",
+      "Earth's spin alone"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Where did Chandrayaan-3 land in 2023?",
+     "options": [
+      "Near the Moon's south pole",
+      "On the far side",
+      "At the Apollo 11 site",
+      "Near the north pole"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "mars",
+   "name": "Mars",
+   "indianName": "Mangal",
+   "kind": "planet",
+   "subtitle": "The Red Planet",
+   "stats": [
+    "Diameter: 6,779 km",
+    "Day: 24 h 37 min",
+    "Moons: 2"
+   ],
+   "facts": [
+    "Mars looks red because its soil is full of iron oxide, which is rust.",
+    "Olympus Mons on Mars is the tallest volcano in the Solar System, about 2.5 times the height of Everest.",
+    "It has two small moons, Phobos and Deimos.",
+    "A day on Mars is only a little longer than ours, about 24 hours 37 minutes.",
+    "India's Mangalyaan reached Mars in 2014, making India the first country to succeed on its first attempt."
+   ],
+   "quiz": [
+    {
+     "q": "Why does Mars look red?",
+     "options": [
+      "It is very hot",
+      "Its soil contains rust (iron oxide)",
+      "It reflects light from the Sun's red side",
+      "It is covered in red plants"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is Olympus Mons?",
+     "options": [
+      "A Martian moon",
+      "A rover",
+      "The tallest volcano in the Solar System",
+      "A crater"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What are the names of Mars's two moons?",
+     "options": [
+      "Phobos and Deimos",
+      "Titan and Rhea",
+      "Io and Europa",
+      "Triton and Nereid"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In which year did India's Mangalyaan reach Mars?",
+     "options": [
+      "2008",
+      "2014",
+      "2019",
+      "2023"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "asteroids",
+   "name": "The Asteroid Belt",
+   "indianName": "",
+   "kind": "region",
+   "subtitle": "A ring of rocky leftovers between Mars and Jupiter",
+   "stats": [
+    "Location: between Mars and Jupiter",
+    "Largest object: Ceres (about 940 km)"
+   ],
+   "facts": [
+    "The asteroid belt lies between the orbits of Mars and Jupiter.",
+    "It holds millions of rocky pieces left over from when the planets formed.",
+    "Jupiter's strong gravity stirred them up, so they never joined into a planet.",
+    "The largest object, Ceres, is round enough to be a dwarf planet.",
+    "The asteroids are very spread out. Spacecraft fly through without hitting anything."
+   ],
+   "quiz": [
+    {
+     "q": "Between which two planets is the asteroid belt?",
+     "options": [
+      "Earth and Mars",
+      "Mars and Jupiter",
+      "Jupiter and Saturn",
+      "Venus and Earth"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the largest object in the asteroid belt?",
+     "options": [
+      "Pluto",
+      "Vesta",
+      "Ceres",
+      "Halley"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why didn't the asteroids form a planet?",
+     "options": [
+      "They were too hot",
+      "Jupiter's gravity kept stirring them up",
+      "The Sun pushed them apart",
+      "They are made of ice"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "jupiter",
+   "name": "Jupiter",
+   "indianName": "Brihaspati (Guru)",
+   "kind": "planet",
+   "subtitle": "The king of the planets, a giant ball of gas",
+   "stats": [
+    "Diameter: 139,820 km",
+    "Day: about 10 hours",
+    "Type: gas giant"
+   ],
+   "facts": [
+    "Jupiter is the largest planet. More than 1,300 Earths could fit inside it.",
+    "It is a gas giant made mostly of hydrogen and helium, with no solid surface to stand on.",
+    "The Great Red Spot is a giant storm wider than Earth, raging for well over 150 years.",
+    "It spins faster than any other planet: a day lasts only about 10 hours.",
+    "Its moon Ganymede is the largest moon in the Solar System, bigger than Mercury."
+   ],
+   "quiz": [
+    {
+     "q": "What is the Great Red Spot?",
+     "options": [
+      "A volcano",
+      "A giant storm",
+      "A crater",
+      "A red moon"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which is the largest moon in the Solar System?",
+     "options": [
+      "Titan",
+      "Our Moon",
+      "Ganymede",
+      "Europa"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "About how long is a day on Jupiter?",
+     "options": [
+      "10 hours",
+      "24 hours",
+      "3 days",
+      "1 month"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "About how many Earths could fit inside Jupiter?",
+     "options": [
+      "10",
+      "100",
+      "1,300",
+      "1 million"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "saturn",
+   "name": "Saturn",
+   "indianName": "Shani",
+   "kind": "planet",
+   "subtitle": "The jewel of the Solar System",
+   "stats": [
+    "Diameter: 116,460 km",
+    "Year: 29.5 Earth years",
+    "Type: gas giant"
+   ],
+   "facts": [
+    "Saturn's beautiful rings are made of billions of chunks of ice and rock.",
+    "The rings are hundreds of thousands of km wide but in places only about 10 metres thick.",
+    "Saturn is the least dense planet. In a giant enough bathtub, it would float!",
+    "Its biggest moon, Titan, has a thick atmosphere and lakes of liquid methane.",
+    "Saturn has more known moons than any other planet."
+   ],
+   "quiz": [
+    {
+     "q": "What are Saturn's rings made of?",
+     "options": [
+      "Gas",
+      "Chunks of ice and rock",
+      "Solid metal",
+      "Dust from the Sun"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What would happen to Saturn in a giant bathtub of water?",
+     "options": [
+      "It would sink",
+      "It would float",
+      "It would explode",
+      "It would dissolve"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What are the lakes on Saturn's moon Titan made of?",
+     "options": [
+      "Water",
+      "Lava",
+      "Liquid methane",
+      "Liquid iron"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "uranus",
+   "name": "Uranus",
+   "indianName": "Arun",
+   "kind": "planet",
+   "subtitle": "The ice giant that rolls on its side",
+   "stats": [
+    "Diameter: 50,724 km",
+    "Tilt: about 98°",
+    "Year: 84 Earth years"
+   ],
+   "facts": [
+    "Uranus is tilted about 98°, so it rolls around the Sun on its side.",
+    "It is an ice giant, made of water, ammonia and methane ices around a rocky core.",
+    "Methane gas in its atmosphere gives it a pale blue-green colour.",
+    "It was the first planet discovered with a telescope, by William Herschel in 1781.",
+    "It has the coldest atmosphere of any planet, about -224 °C."
+   ],
+   "quiz": [
+    {
+     "q": "What is unusual about Uranus?",
+     "options": [
+      "It has no gravity",
+      "It rotates on its side",
+      "It is the hottest planet",
+      "It has no atmosphere"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What gives Uranus its blue-green colour?",
+     "options": [
+      "Oceans",
+      "Methane gas",
+      "Ice crystals reflecting the sky",
+      "Copper"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Who discovered Uranus in 1781?",
+     "options": [
+      "Galileo Galilei",
+      "Isaac Newton",
+      "William Herschel",
+      "Aryabhata"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "neptune",
+   "name": "Neptune",
+   "indianName": "Varun",
+   "kind": "planet",
+   "subtitle": "The windy blue world at the edge of the planets",
+   "stats": [
+    "Diameter: 49,244 km",
+    "Year: 165 Earth years",
+    "Winds: up to about 2,000 km/h"
+   ],
+   "facts": [
+    "Neptune is the farthest planet from the Sun.",
+    "It has the fastest winds in the Solar System, up to about 2,000 km/h.",
+    "It was found in 1846 using maths: astronomers predicted where it should be before anyone saw it.",
+    "One year on Neptune lasts 165 Earth years.",
+    "Its largest moon, Triton, orbits backwards and has geysers that shoot out nitrogen."
+   ],
+   "quiz": [
+    {
+     "q": "How was Neptune first found?",
+     "options": [
+      "By a space probe",
+      "By maths predictions, then confirmed by telescope",
+      "Ancient people saw it with their eyes",
+      "By accident during an eclipse"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How long is one year on Neptune?",
+     "options": [
+      "12 Earth years",
+      "84 Earth years",
+      "165 Earth years",
+      "1,000 Earth years"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is special about Neptune's moon Triton?",
+     "options": [
+      "It orbits backwards",
+      "It is made of gold",
+      "It is bigger than Neptune",
+      "It has oceans of lava"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Neptune holds the Solar System record for...",
+     "options": [
+      "Most rings",
+      "Fastest winds",
+      "Hottest surface",
+      "Shortest day"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "pluto",
+   "name": "Pluto",
+   "indianName": "Yama",
+   "kind": "planet",
+   "subtitle": "The famous dwarf planet",
+   "stats": [
+    "Diameter: 2,377 km",
+    "Year: 248 Earth years",
+    "Moons: 5"
+   ],
+   "facts": [
+    "Pluto was called the ninth planet until 2006, when astronomers reclassified it as a dwarf planet.",
+    "It is smaller than our own Moon.",
+    "In 2015 the New Horizons spacecraft flew past and found a giant heart-shaped plain of frozen nitrogen.",
+    "One trip around the Sun takes 248 Earth years.",
+    "Its biggest moon, Charon, is so large that Pluto and Charon orbit a point in the space between them."
+   ],
+   "quiz": [
+    {
+     "q": "In which year was Pluto reclassified as a dwarf planet?",
+     "options": [
+      "1930",
+      "1990",
+      "2006",
+      "2015"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which spacecraft flew past Pluto in 2015?",
+     "options": [
+      "Voyager 1",
+      "New Horizons",
+      "Chandrayaan",
+      "Hubble"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is Pluto's heart-shaped plain made of?",
+     "options": [
+      "Lava",
+      "Frozen nitrogen",
+      "Sand",
+      "Liquid water"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is the name of Pluto's biggest moon?",
+     "options": [
+      "Titan",
+      "Charon",
+      "Triton",
+      "Phobos"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "kuiper",
+   "name": "The Kuiper Belt",
+   "indianName": "",
+   "kind": "region",
+   "subtitle": "The icy frontier beyond Neptune",
+   "stats": [
+    "Location: beyond Neptune",
+    "Famous members: Pluto, Eris, Arrokoth"
+   ],
+   "facts": [
+    "The Kuiper Belt is a huge ring of icy bodies beyond the orbit of Neptune.",
+    "It is like the asteroid belt, but much bigger, and made mostly of ice instead of rock.",
+    "Dwarf planets such as Pluto, Eris and Makemake live here.",
+    "Many short-period comets, which return every few decades, come from this region.",
+    "Arrokoth, a snowman-shaped object visited by New Horizons in 2019, is the most distant object a spacecraft has explored."
+   ],
+   "quiz": [
+    {
+     "q": "Where is the Kuiper Belt?",
+     "options": [
+      "Between Mars and Jupiter",
+      "Beyond Neptune",
+      "Inside the Sun",
+      "Around Earth"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What are Kuiper Belt objects mostly made of?",
+     "options": [
+      "Gold",
+      "Ice",
+      "Gas",
+      "Lava"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What shape is Arrokoth?",
+     "options": [
+      "A perfect ball",
+      "A snowman",
+      "A ring",
+      "A cube"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which of these comes from the Kuiper Belt?",
+     "options": [
+      "Short-period comets",
+      "The Moon",
+      "Sunspots",
+      "Meteors from Mars"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "orion",
+   "name": "Orion",
+   "indianName": "Mriga",
+   "kind": "constellation",
+   "subtitle": "The Hunter, one of the easiest constellations to spot",
+   "stats": [
+    "Best seen: winter evenings (Dec to Mar)",
+    "Brightest stars: Rigel and Betelgeuse"
+   ],
+   "facts": [
+    "A constellation is a pattern of stars. Orion is shaped like a hunter.",
+    "The three stars in a row across the middle are called Orion's Belt.",
+    "Betelgeuse, the reddish star at the shoulder, is a red supergiant that will one day explode as a supernova.",
+    "Rigel, at the foot, is a hot blue supergiant. Blue stars are hotter than red ones.",
+    "Below the belt is the Orion Nebula, a cloud where new stars are being born."
+   ],
+   "quiz": [
+    {
+     "q": "What are the three stars in a row in Orion called?",
+     "options": [
+      "The Big Dipper",
+      "Orion's Belt",
+      "The Southern Cross",
+      "The Seven Sisters"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which star in Orion is a red supergiant?",
+     "options": [
+      "Rigel",
+      "Polaris",
+      "Betelgeuse",
+      "Sirius"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the Orion Nebula?",
+     "options": [
+      "A black hole",
+      "A cloud where new stars are born",
+      "A planet",
+      "A comet"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "A blue star like Rigel is...",
+     "options": [
+      "Hotter than a red star",
+      "Colder than a red star",
+      "The same temperature as a red star",
+      "Not a real star"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "sirius",
+   "name": "Sirius",
+   "indianName": "Lubdhak",
+   "kind": "star",
+   "subtitle": "The brightest star in our night sky",
+   "stats": [
+    "Distance: 8.6 light-years",
+    "Constellation: Canis Major",
+    "Type: binary star",
+    "Size: about 1.7 times wider than the Sun"
+   ],
+   "facts": [
+    "Sirius is the brightest star in the night sky, after the Sun.",
+    "It is only 8.6 light-years away, one of our closest stellar neighbours.",
+    "It is really two stars: bright Sirius A and a tiny, very dense white dwarf called Sirius B.",
+    "Sirius A is about twice the Sun's mass and about 25 times brighter.",
+    "It is called the Dog Star because it sits in Canis Major, the Great Dog. Follow Orion's Belt down to find it."
+   ],
+   "quiz": [
+    {
+     "q": "Which is the brightest star in our night sky?",
+     "options": [
+      "Polaris",
+      "Sirius",
+      "Betelgeuse",
+      "Vega"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What kind of star is Sirius B?",
+     "options": [
+      "A red giant",
+      "A white dwarf",
+      "A black hole",
+      "A comet"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Sirius is nicknamed the...",
+     "options": [
+      "North Star",
+      "Dog Star",
+      "Morning Star",
+      "Red Star"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How far away is Sirius?",
+     "options": [
+      "8.6 light-minutes",
+      "8.6 light-years",
+      "860 light-years",
+      "8.6 million light-years"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "polaris",
+   "name": "Polaris",
+   "indianName": "Dhruva Tara",
+   "kind": "star",
+   "subtitle": "The North Star",
+   "stats": [
+    "Distance: about 400 light-years",
+    "Type: yellow supergiant (triple system)",
+    "Size: about 37 times wider than the Sun"
+   ],
+   "facts": [
+    "Polaris sits almost exactly above Earth's North Pole, so it barely moves while other stars circle around it.",
+    "For centuries, travellers and sailors used it to find north.",
+    "It is not the brightest star: about 48 stars in our sky outshine it.",
+    "Polaris is a yellow supergiant, and it is actually a system of three stars.",
+    "You can find it by following the two pointer stars at the end of the Big Dipper."
+   ],
+   "quiz": [
+    {
+     "q": "Why does Polaris seem to stay still in the sky?",
+     "options": [
+      "It doesn't spin",
+      "It is above Earth's North Pole",
+      "It is very close",
+      "It is very bright"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Is Polaris the brightest star in the sky?",
+     "options": [
+      "Yes",
+      "No, many stars are brighter",
+      "It is the faintest",
+      "It changes every night"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which stars help you find Polaris?",
+     "options": [
+      "Orion's Belt",
+      "The pointer stars of the Big Dipper",
+      "The Southern Cross",
+      "The Moon"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Sailors used Polaris to find which direction?",
+     "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "vega",
+   "name": "Vega",
+   "indianName": "Abhijit",
+   "kind": "star",
+   "subtitle": "A once and future North Star",
+   "stats": [
+    "Distance: 25 light-years",
+    "Constellation: Lyra",
+    "Type: blue-white star",
+    "Size: about 2.5 times wider than the Sun"
+   ],
+   "facts": [
+    "Vega is one of the brightest stars in the sky, about 25 light-years away.",
+    "Earth's axis slowly wobbles like a spinning top, over about 26,000 years. This is called precession.",
+    "Because of that wobble, Vega was the pole star about 14,000 years ago and will be again around the year 13,700.",
+    "Vega spins so fast that it bulges at its middle.",
+    "In 1850, Vega became the first star other than the Sun to be photographed."
+   ],
+   "quiz": [
+    {
+     "q": "What will Vega become again in about 12,000 years?",
+     "options": [
+      "A black hole",
+      "The pole star",
+      "A planet",
+      "A supernova"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What makes the pole star change over thousands of years?",
+     "options": [
+      "The Sun moves",
+      "Earth's axis slowly wobbles",
+      "Stars burn out",
+      "The Moon pulls on them"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What was special about Vega in 1850?",
+     "options": [
+      "It exploded",
+      "It was the first star photographed after the Sun",
+      "It was discovered",
+      "It disappeared"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "alphacen",
+   "name": "Alpha Centauri",
+   "indianName": "",
+   "kind": "star",
+   "subtitle": "Our nearest stars",
+   "stats": [
+    "Distance: about 4.2 to 4.4 light-years",
+    "Stars: 3",
+    "Size: A is 1.2 times, B is 0.9 times the Sun"
+   ],
+   "facts": [
+    "Alpha Centauri is the closest star system to our Solar System.",
+    "It has three stars: Alpha Centauri A and B, which are similar to the Sun, and a small red dwarf, Proxima Centauri.",
+    "Proxima Centauri, at 4.2 light-years, is the closest star to the Sun.",
+    "Light from these stars takes over four years to reach us.",
+    "Proxima has at least one planet, Proxima b, in the zone where liquid water could exist."
+   ],
+   "quiz": [
+    {
+     "q": "Which is the closest star to the Sun?",
+     "options": [
+      "Sirius",
+      "Proxima Centauri",
+      "Polaris",
+      "Vega"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many stars are in the Alpha Centauri system?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "10"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What type of star is Proxima Centauri?",
+     "options": [
+      "Red dwarf",
+      "Blue giant",
+      "White dwarf",
+      "Yellow supergiant"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "About how long does its light take to reach us?",
+     "options": [
+      "4 minutes",
+      "4 days",
+      "4 years",
+      "400 years"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "proxima_b",
+   "name": "Proxima b",
+   "indianName": "",
+   "kind": "exoplanet",
+   "subtitle": "The closest known planet beyond our Solar System",
+   "stats": [
+    "Distance: 4.2 light-years",
+    "Year: about 11 days",
+    "Size: a little bigger than Earth"
+   ],
+   "facts": [
+    "An exoplanet is a planet that orbits a star other than our Sun.",
+    "Proxima b orbits Proxima Centauri, the closest star to the Sun. It was discovered in 2016.",
+    "It goes around its star in just over 11 days, so a year there is less than two weeks long.",
+    "It lies in the habitable zone, where it is not too hot and not too cold for liquid water.",
+    "Its red dwarf star throws out strong flares, which might strip away any air the planet has."
+   ],
+   "quiz": [
+    {
+     "q": "What is an exoplanet?",
+     "options": [
+      "A planet orbiting a star other than the Sun",
+      "A planet with no moons",
+      "A moon of Jupiter",
+      "A shooting star"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Which star does Proxima b orbit?",
+     "options": [
+      "Sirius",
+      "Proxima Centauri",
+      "Vega",
+      "The Sun"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How long is a year on Proxima b?",
+     "options": [
+      "365 days",
+      "About 11 days",
+      "100 years",
+      "1 hour"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why is Proxima b exciting?",
+     "options": [
+      "It is in the habitable zone, where liquid water could exist",
+      "It has rings like Saturn",
+      "It is bigger than the Sun",
+      "It is made of diamond"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "pegasi_b",
+   "name": "51 Pegasi b",
+   "indianName": "",
+   "kind": "exoplanet",
+   "subtitle": "The first planet found around a Sun-like star",
+   "stats": [
+    "Distance: about 50 light-years",
+    "Year: about 4 days",
+    "Type: hot Jupiter"
+   ],
+   "facts": [
+    "51 Pegasi b was discovered in 1995 by Michel Mayor and Didier Queloz.",
+    "It was the first planet ever found orbiting a star like our Sun. Its discoverers won the Nobel Prize in Physics in 2019.",
+    "It is a hot Jupiter: a giant gas planet orbiting very close to its star.",
+    "It whizzes around its star in about 4 days, much closer than Mercury is to our Sun.",
+    "Its surface is around 1,000 °C. Its official name is Dimidium."
+   ],
+   "quiz": [
+    {
+     "q": "In which year was 51 Pegasi b discovered?",
+     "options": [
+      "1969",
+      "1995",
+      "2010",
+      "1850"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What kind of planet is 51 Pegasi b?",
+     "options": [
+      "A hot Jupiter",
+      "An icy dwarf planet",
+      "A rocky Earth twin",
+      "A comet"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "How long does it take to orbit its star?",
+     "options": [
+      "About 4 days",
+      "One year",
+      "12 years",
+      "100 days"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "What did its discoverers win in 2019?",
+     "options": [
+      "An Olympic medal",
+      "The Nobel Prize in Physics",
+      "An Oscar",
+      "A space ticket"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "betelgeuse",
+   "name": "Betelgeuse",
+   "indianName": "Ardra",
+   "kind": "star",
+   "subtitle": "A red supergiant near the end of its life",
+   "stats": [
+    "Distance: about 550 light-years",
+    "Type: red supergiant",
+    "Constellation: Orion",
+    "Size: about 700 times wider than the Sun"
+   ],
+   "facts": [
+    "Betelgeuse is the reddish star at Orion's shoulder.",
+    "It is a red supergiant, so big that if it replaced our Sun it would swallow Mercury, Venus, Earth and Mars.",
+    "Red stars like Betelgeuse are cooler than the Sun, only about 3,500 °C on the surface.",
+    "In 2019 and 2020 it suddenly dimmed, because it puffed out a big cloud of dust.",
+    "Some time in the next 100,000 years it will explode as a supernova, bright enough to see in daytime."
+   ],
+   "quiz": [
+    {
+     "q": "What kind of star is Betelgeuse?",
+     "options": [
+      "White dwarf",
+      "Red supergiant",
+      "Neutron star",
+      "Yellow dwarf"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "If Betelgeuse replaced the Sun, which planets would it swallow?",
+     "options": [
+      "Only Mercury",
+      "Mercury to Mars",
+      "None",
+      "All of them"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Why did Betelgeuse dim in 2019 and 2020?",
+     "options": [
+      "It exploded",
+      "It puffed out a cloud of dust",
+      "The Moon blocked it",
+      "It moved away"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How will Betelgeuse most likely end?",
+     "options": [
+      "As a supernova",
+      "It will turn into a planet",
+      "It will freeze",
+      "It will last forever"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "rigel",
+   "name": "Rigel",
+   "indianName": "",
+   "kind": "star",
+   "subtitle": "The blue-white foot of Orion",
+   "stats": [
+    "Distance: about 860 light-years",
+    "Type: blue supergiant",
+    "Surface: about 11,000 °C",
+    "Size: about 79 times wider than the Sun"
+   ],
+   "facts": [
+    "Rigel is usually the brightest star in the constellation Orion, at the hunter's foot.",
+    "It is a blue supergiant, about twice as hot on the surface as our Sun.",
+    "It shines tens of thousands of times brighter than the Sun.",
+    "Star colour tells temperature: blue stars are the hottest, red stars the coolest.",
+    "Rigel is not alone: it has smaller companion stars orbiting it."
+   ],
+   "quiz": [
+    {
+     "q": "What does Rigel's blue colour tell us?",
+     "options": [
+      "It is very hot",
+      "It is very cold",
+      "It is made of water",
+      "It is very young"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Where is Rigel in the Orion constellation?",
+     "options": [
+      "The head",
+      "The belt",
+      "The foot",
+      "The sword"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Which stars are the hottest?",
+     "options": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Blue"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "bigdipper",
+   "name": "The Big Dipper",
+   "indianName": "Saptarishi",
+   "kind": "constellation",
+   "subtitle": "Seven bright stars in the Great Bear",
+   "stats": [
+    "Part of: Ursa Major (the Great Bear)",
+    "Stars in the pattern: 7"
+   ],
+   "facts": [
+    "The Big Dipper is a pattern of seven bright stars inside the constellation Ursa Major, the Great Bear.",
+    "In India it is called Saptarishi, the Seven Sages.",
+    "The two stars at the end of the bowl, Dubhe and Merak, are the pointer stars: follow them to find Polaris.",
+    "The middle star of the handle, Mizar, has a faint companion called Alcor. Seeing both was an ancient eyesight test.",
+    "From northern India it is best seen in spring evenings."
+   ],
+   "quiz": [
+    {
+     "q": "What is the Big Dipper called in India?",
+     "options": [
+      "Mriga",
+      "Saptarishi",
+      "Vrischika",
+      "Dhruva"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "The pointer stars of the Big Dipper point to...",
+     "options": [
+      "Sirius",
+      "Polaris",
+      "The Moon",
+      "Mars"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "How many stars make up the Big Dipper pattern?",
+     "options": [
+      "5",
+      "7",
+      "9",
+      "12"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Mizar and Alcor were used as an ancient test of...",
+     "options": [
+      "Strength",
+      "Eyesight",
+      "Memory",
+      "Speed"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "scorpius",
+   "name": "Scorpius",
+   "indianName": "Vrischika",
+   "kind": "constellation",
+   "subtitle": "The Scorpion with a glowing red heart",
+   "stats": [
+    "Best seen: summer evenings (Jun to Aug)",
+    "Heart star: Antares (Jyeshtha)"
+   ],
+   "facts": [
+    "Scorpius is shaped like a scorpion with a long, curling tail.",
+    "Its bright red heart is Antares, called Jyeshtha in India.",
+    "Antares is a red supergiant, around 700 times wider than the Sun.",
+    "The name Antares means rival of Mars, because both look red.",
+    "Scorpius lies near the bright centre of the Milky Way, which is in the neighbouring constellation Sagittarius."
+   ],
+   "quiz": [
+    {
+     "q": "Which star is the heart of Scorpius?",
+     "options": [
+      "Rigel",
+      "Antares",
+      "Polaris",
+      "Sirius"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What does the name Antares mean?",
+     "options": [
+      "Heart of fire",
+      "Rival of Mars",
+      "King of stars",
+      "Red eye"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What shape is Scorpius?",
+     "options": [
+      "A hunter",
+      "A bear",
+      "A scorpion",
+      "A cross"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What kind of star is Antares?",
+     "options": [
+      "A white dwarf",
+      "A red supergiant",
+      "A neutron star",
+      "A yellow dwarf like the Sun"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "cassiopeia",
+   "name": "Cassiopeia",
+   "indianName": "",
+   "kind": "constellation",
+   "subtitle": "The W in the northern sky",
+   "stats": [
+    "Shape: W or M",
+    "Best seen: autumn and winter evenings"
+   ],
+   "facts": [
+    "Cassiopeia's five bright stars make a clear W shape, or an M, depending on the time of night.",
+    "It is named after a proud queen from Greek mythology.",
+    "From far-northern places it never sets, circling Polaris all night.",
+    "It sits on the opposite side of Polaris from the Big Dipper, so either one can help you find the North Star.",
+    "It holds Cassiopeia A, the glowing remains of a star that exploded about 340 years ago as seen from Earth."
+   ],
+   "quiz": [
+    {
+     "q": "What letter does Cassiopeia look like?",
+     "options": [
+      "X",
+      "W",
+      "T",
+      "O"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Cassiopeia helps you find which star?",
+     "options": [
+      "Sirius",
+      "Polaris",
+      "Rigel",
+      "The Sun"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Cassiopeia is named after...",
+     "options": [
+      "A queen",
+      "A hunter",
+      "A bear",
+      "A ship"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "id": "crux",
+   "name": "The Southern Cross",
+   "indianName": "Trishanku",
+   "kind": "constellation",
+   "subtitle": "The smallest constellation of all",
+   "stats": [
+    "Official name: Crux",
+    "Stars in the cross: 4 bright + 1 faint"
+   ],
+   "facts": [
+    "Crux, the Southern Cross, is the smallest of the 88 constellations.",
+    "Its long arm points towards the south celestial pole, helping travellers find south.",
+    "It appears on the flags of Australia, New Zealand, Brazil, Papua New Guinea and Samoa.",
+    "In India it is called Trishanku, and it can be seen low in the southern sky from southern parts of the country.",
+    "Its brightest star, Acrux, is actually a system of several stars."
+   ],
+   "quiz": [
+    {
+     "q": "What is special about the size of Crux?",
+     "options": [
+      "It is the biggest",
+      "It is the smallest",
+      "It has no stars",
+      "It moves every night"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "The Southern Cross helps travellers find which direction?",
+     "options": [
+      "North",
+      "East",
+      "South",
+      "West"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What is the Southern Cross called in India?",
+     "options": [
+      "Saptarishi",
+      "Trishanku",
+      "Mriga",
+      "Vrischika"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Which country's flag shows the Southern Cross?",
+     "options": [
+      "India",
+      "Australia",
+      "Japan",
+      "Canada"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  {
+   "id": "sgra",
+   "name": "Sagittarius A*",
+   "indianName": "",
+   "kind": "blackhole",
+   "subtitle": "The giant black hole at the heart of the Milky Way",
+   "stats": [
+    "Distance: about 26,000 light-years",
+    "Mass: about 4 million Suns",
+    "First image: 2022"
+   ],
+   "facts": [
+    "At the very centre of the Milky Way is a supermassive black hole called Sagittarius A*.",
+    "It holds about 4 million times the Sun's mass, squeezed into a space smaller than Mercury's orbit.",
+    "Its gravity is so strong that past its edge, the event horizon, not even light can escape.",
+    "Stars race around it at thousands of km per second. Tracking them proved it was there, earning the 2020 Nobel Prize in Physics.",
+    "In 2022, the Event Horizon Telescope released the first image of its glowing ring."
+   ],
+   "quiz": [
+    {
+     "q": "What is at the centre of the Milky Way?",
+     "options": [
+      "The Sun",
+      "A supermassive black hole",
+      "A giant planet",
+      "Nothing at all"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What cannot escape from inside a black hole's event horizon?",
+     "options": [
+      "Only rocks",
+      "Only gas",
+      "Not even light",
+      "Only planets"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "About how massive is Sagittarius A*?",
+     "options": [
+      "As massive as Earth",
+      "As massive as the Sun",
+      "About 4 million Suns",
+      "About 4 billion Suns"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "In which year was the first image of Sagittarius A* released?",
+     "options": [
+      "1969",
+      "2001",
+      "2014",
+      "2022"
+     ],
+     "answer": 3
+    }
+   ]
+  },
+  {
+   "id": "phobos",
+   "name": "Phobos",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "The larger moon of Mars",
+   "stats": [
+    "Size: about 22 km across"
+   ],
+   "facts": [
+    "Phobos orbits so close to Mars that it goes around the planet three times a day.",
+    "It is slowly spiralling inwards and will break apart or crash into Mars in about 50 million years.",
+    "Its name means fear in Greek."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "deimos",
+   "name": "Deimos",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "The small outer moon of Mars",
+   "stats": [
+    "Size: about 12 km across"
+   ],
+   "facts": [
+    "Deimos is one of the smallest moons in the Solar System.",
+    "Seen from Mars, it would look like a bright star.",
+    "Its name means dread in Greek."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "io",
+   "name": "Io",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "Jupiter's volcano moon",
+   "stats": [
+    "Volcanoes: hundreds"
+   ],
+   "facts": [
+    "Io is the most volcanically active world in the Solar System.",
+    "Jupiter's gravity squeezes and stretches Io, heating its insides.",
+    "Sulfur from its volcanoes paints it yellow, orange and red."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "europa",
+   "name": "Europa",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "An ice world hiding an ocean",
+   "stats": [
+    "Ocean: under an icy shell"
+   ],
+   "facts": [
+    "Under Europa's icy crust is a salty ocean, holding more water than all of Earth's oceans.",
+    "The brown lines on its surface are cracks in the ice.",
+    "It is one of the best places to search for life beyond Earth."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "ganymede",
+   "name": "Ganymede",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "The biggest moon in the Solar System",
+   "stats": [
+    "Diameter: about 5,270 km"
+   ],
+   "facts": [
+    "Ganymede is bigger than the planet Mercury.",
+    "It is the only moon known to have its own magnetic field.",
+    "Scientists think it also hides an ocean beneath its ice."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "callisto",
+   "name": "Callisto",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "The most cratered moon",
+   "stats": [
+    "Surface age: about 4 billion years"
+   ],
+   "facts": [
+    "Callisto is covered in craters from edge to edge.",
+    "Its surface has barely changed for about 4 billion years.",
+    "It is Jupiter's second-largest moon."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "titan",
+   "name": "Titan",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "Saturn's giant hazy moon",
+   "stats": [
+    "Atmosphere: thick, mostly nitrogen"
+   ],
+   "facts": [
+    "Titan is the only moon with a thick atmosphere.",
+    "It has rivers, lakes and seas, but they are filled with liquid methane, not water.",
+    "In 2005 the Huygens probe landed on Titan, the most distant landing ever made."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "enceladus",
+   "name": "Enceladus",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "Saturn's icy fountain moon",
+   "stats": [
+    "Size: about 500 km across"
+   ],
+   "facts": [
+    "Geysers near its south pole shoot water from an underground ocean into space.",
+    "That spray helps feed one of Saturn's rings.",
+    "Its fresh ice makes it one of the brightest objects in the Solar System."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "mimas",
+   "name": "Mimas",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "The moon with a giant crater",
+   "stats": [
+    "Big crater: Herschel, about 130 km wide"
+   ],
+   "facts": [
+    "Mimas has one enormous crater, called Herschel, that makes it look like a giant eye.",
+    "The crater is about a third as wide as the whole moon.",
+    "Mimas is small but round, about 400 km across."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "titania",
+   "name": "Titania",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "Uranus's largest moon",
+   "stats": [
+    "Diameter: about 1,580 km"
+   ],
+   "facts": [
+    "Titania is the biggest of Uranus's moons.",
+    "It is named after the queen of the fairies in Shakespeare's play A Midsummer Night's Dream.",
+    "Long valleys and cliffs cross its icy surface."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "miranda",
+   "name": "Miranda",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "The patchwork moon of Uranus",
+   "stats": [
+    "Tallest cliff: about 20 km"
+   ],
+   "facts": [
+    "Miranda looks like it was smashed apart and stuck back together.",
+    "Its cliff Verona Rupes is about 20 km high, the tallest known cliff in the Solar System.",
+    "Uranus's moons are named after characters from Shakespeare and Pope."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "triton",
+   "name": "Triton",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "Neptune's backwards moon",
+   "stats": [
+    "Temperature: about -235 °C"
+   ],
+   "facts": [
+    "Triton orbits Neptune backwards, the opposite way to Neptune's spin.",
+    "It was probably a Kuiper Belt object captured by Neptune's gravity.",
+    "Geysers on Triton shoot nitrogen gas high above its frozen surface."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "charon",
+   "name": "Charon",
+   "indianName": "",
+   "kind": "moon",
+   "subtitle": "Pluto's partner moon",
+   "stats": [
+    "Diameter: about 1,200 km"
+   ],
+   "facts": [
+    "Charon is about half as wide as Pluto, so they are almost a double world.",
+    "Pluto and Charon always show each other the same face.",
+    "Its dark red north pole is nicknamed Mordor."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "aries",
+   "name": "Aries",
+   "indianName": "Mesha",
+   "kind": "constellation",
+   "subtitle": "The Ram, first of the 12 rashis",
+   "stats": [
+    "Brightest star: Hamal",
+    "Nakshatra: Ashwini"
+   ],
+   "facts": [
+    "Aries is the Ram, and Mesha is the first rashi of the zodiac.",
+    "Over 2,000 years ago the Sun was in Aries at the start of spring, so it became the first sign.",
+    "The ram's head stars, Sheratan and Mesarthim, form the nakshatra Ashwini."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "taurus",
+   "name": "Taurus",
+   "indianName": "Vrishabha",
+   "kind": "constellation",
+   "subtitle": "The Bull with a fiery red eye",
+   "stats": [
+    "Red eye: Aldebaran (Rohini)",
+    "Star cluster: the Pleiades (Krittika)"
+   ],
+   "facts": [
+    "The bull's red eye is Aldebaran, known in India as Rohini.",
+    "The Pleiades, called Krittika, is a cluster of hundreds of young stars. You can see about six or seven with your eyes.",
+    "Near the tip of one horn is the Crab Nebula, left over from a star that exploded in the year 1054."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "gemini",
+   "name": "Gemini",
+   "indianName": "Mithuna",
+   "kind": "constellation",
+   "subtitle": "The Twins, Castor and Pollux",
+   "stats": [
+    "Twin stars: Castor and Pollux",
+    "Nakshatra: Punarvasu"
+   ],
+   "facts": [
+    "Gemini's two brightest stars, Castor and Pollux, are the heads of the twins.",
+    "Castor looks like one star, but it is actually a family of six stars.",
+    "The Geminid meteor shower seems to come from Gemini every December."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "cancer",
+   "name": "Cancer",
+   "indianName": "Karka",
+   "kind": "constellation",
+   "subtitle": "The Crab, faintest of the rashis",
+   "stats": [
+    "Star cluster: the Beehive (Praesepe)",
+    "Nakshatra: Pushya"
+   ],
+   "facts": [
+    "Cancer is the faintest of the 12 rashis. None of its stars are very bright.",
+    "At its centre is the Beehive Cluster, a fuzzy patch of about a thousand stars.",
+    "Its stars form the nakshatra Pushya."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "leo",
+   "name": "Leo",
+   "indianName": "Simha",
+   "kind": "constellation",
+   "subtitle": "The Lion",
+   "stats": [
+    "Heart star: Regulus (Magha)",
+    "Shape: a backwards question mark for the head"
+   ],
+   "facts": [
+    "A curve of stars shaped like a backwards question mark forms the lion's head and mane.",
+    "Its brightest star, Regulus, is called Magha in India. It spins so fast it is squashed into an egg shape.",
+    "The Leonid meteor shower seems to come from Leo every November."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "virgo",
+   "name": "Virgo",
+   "indianName": "Kanya",
+   "kind": "constellation",
+   "subtitle": "The Maiden, biggest of the rashis",
+   "stats": [
+    "Brightest star: Spica (Chitra)",
+    "Galaxies: the Virgo Cluster"
+   ],
+   "facts": [
+    "Virgo is the largest rashi and the second-largest constellation in the whole sky.",
+    "Its bright blue-white star Spica is called Chitra in India.",
+    "Far behind Virgo's stars lies the Virgo Cluster, a group of more than a thousand galaxies."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "libra",
+   "name": "Libra",
+   "indianName": "Tula",
+   "kind": "constellation",
+   "subtitle": "The Scales",
+   "stats": [
+    "Stars: Zubenelgenubi and Zubeneschamali",
+    "Nakshatra: Vishakha"
+   ],
+   "facts": [
+    "Libra is the only rashi that is an object, a pair of weighing scales, not a living thing.",
+    "Its stars were once thought of as the claws of the Scorpion next door.",
+    "Zubenelgenubi means the southern claw, and Zubeneschamali means the northern claw."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "sagittarius",
+   "name": "Sagittarius",
+   "indianName": "Dhanu",
+   "kind": "constellation",
+   "subtitle": "The Archer, shaped like a teapot",
+   "stats": [
+    "Shape: the Teapot",
+    "Points towards: the centre of the Milky Way"
+   ],
+   "facts": [
+    "Sagittarius is an archer, but its brightest stars look like a teapot.",
+    "When you look towards Sagittarius, you are looking at the centre of our galaxy and the black hole Sagittarius A*.",
+    "It is full of glowing gas clouds, like the Lagoon Nebula."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "capricornus",
+   "name": "Capricornus",
+   "indianName": "Makara",
+   "kind": "constellation",
+   "subtitle": "The Sea-Goat",
+   "stats": [
+    "Shape: a big triangle",
+    "Festival: Makar Sankranti"
+   ],
+   "facts": [
+    "Capricornus is a sea-goat, half goat and half fish.",
+    "Its faint stars make a large triangle shape.",
+    "The festival of Makar Sankranti in January marks the Sun entering Makara rashi."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "aquarius",
+   "name": "Aquarius",
+   "indianName": "Kumbha",
+   "kind": "constellation",
+   "subtitle": "The Water Bearer",
+   "stats": [
+    "Nakshatra: Shatabhisha",
+    "Nebula: the Helix Nebula"
+   ],
+   "facts": [
+    "Aquarius is a person pouring water from a pot. Kumbha means pot.",
+    "The Helix Nebula, the glowing shell of a dying star, lies in Aquarius.",
+    "Its stars form the nakshatra Shatabhisha."
+   ],
+   "quiz": []
+  },
+  {
+   "id": "pisces",
+   "name": "Pisces",
+   "indianName": "Meena",
+   "kind": "constellation",
+   "subtitle": "The Two Fish, last of the rashis",
+   "stats": [
+    "Brightest star: Alrescha",
+    "Nakshatra: Revati"
+   ],
+   "facts": [
+    "Pisces shows two fish tied together by a cord.",
+    "Its star Alrescha means the cord, the knot that ties the fish.",
+    "Meena is the twelfth and last rashi, and its stars form the nakshatra Revati."
+   ],
+   "quiz": []
+  }
+ ]
+}
